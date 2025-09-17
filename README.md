@@ -1,4 +1,4 @@
-# SchlankerAngular
+# Brom
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.0.
 
@@ -57,3 +57,13 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+
+
+WAS ICH BISHER GELERNT HABE:
+- manchmal hilft nichts außer node_modules zu löschen und so ein frisches npm install zu forcen
+- das unit testing mit karma und jasmin ist veraltet -> vitest ist eine gute alternative
+- styles können innerhalb der Komponenten gekapselt werden, sodass sie nur diese betreffen
+- daten-bindung zwischen dem HTML und der Typescript Klasse funktioniert am modernsten mit Signalen statt einfachen Variablen
+- eltern komponenten können Daten an die Kinder Komponenten schicken mithilfe von input und [] im html

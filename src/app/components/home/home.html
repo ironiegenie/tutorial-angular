@@ -1,0 +1,11 @@
+<!-- <app-greeting [message]="'Hallo liebe Welt!'" /> -->
+<app-greeting [message]="homeMessage()" />
+
+<app-counter/>
+
+<input 
+    placeholder="Tippe etwas.." 
+    type="text" 
+    (keyup)="keyPressHandler($event)"
+>
+
